@@ -1,0 +1,8 @@
+Video URL:
+https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/b2070bf987cc2ec8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/b2070bf987cc2ec8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/zT7BqXHL/Naruto-Shippuden-S13-E06-720p-HEVC-HIN-ENG-JAP-PIKAHD-EU-thumbnail.jpg
